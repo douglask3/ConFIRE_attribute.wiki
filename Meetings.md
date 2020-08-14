@@ -8,6 +8,7 @@ things to think about:
 * Are drivers different to the ones found for burnt area
 * Contrasting control strength in different  bioclimatic regions, i.e Savanna vs Tropical Humid forests vs Boreal Forest
 * What variables would be needed for modelling and/or attribution studies
+* Including something to do with soil moisture -> FRP -> spill moisture feedbacks (i.em more intense FRP leads to drier fuel conidiitons)
 
 Ideas that could be useful
 * Maybe think about splitting into different FRP levels
@@ -24,6 +25,7 @@ Initial causal influence study:
 * Ning
 * Doug
 * Chantelle
+* Toby
 
 Attribution (maybe as follow up)
 * Patrica
@@ -34,9 +36,9 @@ Attribution (maybe as follow up)
 **Actions**
 * _**Ning**_: Send round FRP GLM paper
 * _**Yannis**_: Send _**Doug **_ global FRP data
-* _**Doug**_: Trying running ConFIRE with FRP
+* _**Doug**_: Trying running ConFIRE with FRP. Think about any restructuring of the model that needs doing
 
-### Australian fires 2019/2020 = Attribution studies
+### Australian fires 2019/2020 - Attribution studies
 
 * Extend Oxford groups attribution study to include ConFIRE variables - for now, that's just burnt area :D
 * That way we can remove the human signal from fire-weather
@@ -50,12 +52,12 @@ SL: Send round available monthly attribution variables, indicating ones availabl
 DK: Rejig of the model to get working with attribution variables.
 
 People:
-Sl 
-DK
-CB (McAthur and Abstruing)
-MB
-DN
-RW
+Sihan Li  
+Doug
+Chantelle (McAthur and Abstruing)
+Megan
+Ning
+Rhys
 
 ### Representation of future fitures
 Looking at future fire changes, including:
@@ -69,22 +71,23 @@ Looking at future fire changes, including:
 DK/MB: Think about how to finish off UKESM control representation.
 
 People:
-MB
-JT
-CB
-DK
-SI
+Megan
+Joao
+Chantelle
+Doug
+Sihan Li 
 
 ### Future vegetation and fuel dynamics
 
+* What's the best way to represent f
 *LULCC from CMIP6 LUMIP stuff - SL.
 
 People:
-PS
-CB
-DK
-DN
-SL
+Sihan Li 
+Patricia
+Chantelle
+Doug
+Ning
 
 Things we didn't get around to talking about:
 *Amazon fires 2020
