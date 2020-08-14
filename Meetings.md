@@ -33,10 +33,14 @@ Attribution (maybe as follow up)
 * Doug
 * Chantelle
 
+***
+
 **Actions**
 * _**Ning**_: Send round FRP GLM paper
 * _**Yannis**_: Send _**Doug **_ global FRP data
 * _**Doug**_: Trying running ConFIRE with FRP. Think about any restructuring of the model that needs doing
+
+***
 
 ### Australian fires 2019/2020 - Attribution studies
 
@@ -47,10 +51,6 @@ Other stuff we should still think about
 * ENSO, IOD, Rapid Strat warming.
 * Stuff on the likelihood of human-started fires being the cause of the fire season
 
-**Actions**
-* _Sihan Li**_: Send round available monthly attribution variables, indicating ones available regionally and locally.
-* _**Doug**_: Rejig of the model to get working with attribution variables.
-
 People:
 * Sihan Li  
 * Doug
@@ -58,6 +58,14 @@ People:
 * Megan
 * Ning
 * Rhys
+
+***
+
+**Actions**
+* _Sihan Li**_: Send round available monthly attribution variables, indicating ones available regionally and locally.
+* _**Doug**_: Rejig of the model to get working with attribution variables.
+
+***
 
 ### Representation of future fitures
 Looking at future fire changes, including:
@@ -67,15 +75,22 @@ Looking at future fire changes, including:
 * Fire drivers? (Weather/fuel/ignitions/land and fire management?)
 * Climate drivers? ( and/or climate change?)
 
-***Actions***
-* _**Doug/Megan**_: Think about how to finish off UKESM control representation.
 
 People:
+* Chris H
 * Megan
 * Joao
 * Chantelle
 * Doug
 * Sihan Li 
+
+***
+
+***Actions***
+* _**Doug/Megan**_: Think about how to finish off UKESM control representation.
+
+***
+
 
 ### Future vegetation and fuel dynamics
 
@@ -94,5 +109,12 @@ Things we didn't get around to talking about:
 * INFERNO parameterisation
 * Model workflow (possible GMD paper next year?)
 
-***Actions***a
+
+***
+
+
+***Actions***
 * _**Patricia/Chantelle/Doug**_: Have a think (nd chat) about the best way to study future fuel dynamics)
+
+
+***
