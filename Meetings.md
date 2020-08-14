@@ -28,6 +28,7 @@ Initial causal influence study:
 * Toby
 
 Attribution (maybe as follow up)
+* Chris H
 * Patrica
 * Sihan Li
 * Doug
@@ -55,6 +56,7 @@ People:
 * Sihan Li  
 * Doug
 * Chantelle (McAthur and Abstruing)
+* Chris H
 * Megan
 * Ning
 * Rhys
