@@ -48,16 +48,16 @@ Other stuff we should still think about
 * Stuff on the likelihood of human-started fires being the cause of the fire season
 
 **Actions**
-SL: Send round available monthly attribution variables, indicating ones available regionally and locally.
-DK: Rejig of the model to get working with attribution variables.
+* _Sihan Li**_: Send round available monthly attribution variables, indicating ones available regionally and locally.
+* _**Doug**_: Rejig of the model to get working with attribution variables.
 
 People:
-Sihan Li  
-Doug
-Chantelle (McAthur and Abstruing)
-Megan
-Ning
-Rhys
+* Sihan Li  
+* Doug
+* Chantelle (McAthur and Abstruing)
+* Megan
+* Ning
+* Rhys
 
 ### Representation of future fitures
 Looking at future fire changes, including:
@@ -68,28 +68,31 @@ Looking at future fire changes, including:
 * Climate drivers? ( and/or climate change?)
 
 ***Actions***
-DK/MB: Think about how to finish off UKESM control representation.
+* _**Doug/Megan**_: Think about how to finish off UKESM control representation.
 
 People:
-Megan
-Joao
-Chantelle
-Doug
-Sihan Li 
+* Megan
+* Joao
+* Chantelle
+* Doug
+* Sihan Li 
 
 ### Future vegetation and fuel dynamics
 
 * What's the best way to represent f
-*LULCC from CMIP6 LUMIP stuff - SL.
+* LULCC from CMIP6 LUMIP stuff - SL.
 
 People:
-Sihan Li 
-Patricia
-Chantelle
-Doug
-Ning
+* Sihan Li 
+* Patricia
+* Chantelle
+* Doug
+* Ning
 
 Things we didn't get around to talking about:
-*Amazon fires 2020
-*INFERNO parameterisation
+* Amazon fires 2020
+* INFERNO parameterisation
 * Model workflow (possible GMD paper next year?)
+
+***Actions***a
+* _**Patricia/Chantelle/Doug**_: Have a think (nd chat) about the best way to study future fuel dynamics)
