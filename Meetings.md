@@ -18,7 +18,7 @@ Basic steps:
 * Run Global optimization and see what regions pop out.
 
 **People**:
-Inital causal influence study:
+Initial causal influence study:
 * Yannis
 * Rob P
 * Ning
@@ -36,29 +36,28 @@ Attribution (maybe as follow up)
 * _**Yannis**_: Send _**Doug **_ global FRP data
 * _**Doug**_: Trying running ConFIRE with FRP
 
-Recent Paper:
-* Ning send round GLM paper on FRP.
-Please add 👍 
-
 ### Australian fires 2019/2020 = Attribution studies
 
 * Extend Oxford groups attribution study to include ConFIRE variables - for now, that's just burnt area :D
-* That way we can remove human signal from fire weather
+* That way we can remove the human signal from fire-weather
 
 Other stuff we should still think about
 * ENSO, IOD, Rapid Strat warming.
-* 
-SL: Monthly attribution variables
-    Global and regional
+* Stuff on the likelihood of human-started fires being the cause of the fire season
 
-Rejigging of the model to get working with attribution variables.
-
+Looking at future fire changes, including:
+* How to incorporate CMIP6 climate data (and the issues they have at the tails) into our Bayesian framework.
+* Use of IMOGEN vs use of straight CMIP6 data
+* Get CMIP6 data - ESMVal Tools.
 * Fire drivers? (Weather/fuel/ignitions/land and fire management?)
 * Climate drivers? ( and/or climate change?)
 
-* IMOGEN
-* Get CMIP6 data - ESMVal Tools.
-    * EC EARTH
+**Actions**
+SL: Send round available monthly attribution variables, indicating ones available regionally and locally.
+DK: Rejig of the model to get working with attribution variables.
+
+
+
 
 People:
 Sl 
