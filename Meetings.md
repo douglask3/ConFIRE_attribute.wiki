@@ -62,7 +62,7 @@ People:
 ***
 
 **Actions**
-* _Sihan Li**_: Send round available monthly attribution variables, indicating ones available regionally and locally.
+* _**Sihan Li**_: Send round available monthly attribution variables, indicating ones available regionally and locally.
 * _**Doug**_: Rejig of the model to get working with attribution variables.
 
 ***
