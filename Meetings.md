@@ -45,19 +45,9 @@ Other stuff we should still think about
 * ENSO, IOD, Rapid Strat warming.
 * Stuff on the likelihood of human-started fires being the cause of the fire season
 
-Looking at future fire changes, including:
-* How to incorporate CMIP6 climate data (and the issues they have at the tails) into our Bayesian framework.
-* Use of IMOGEN vs use of straight CMIP6 data
-* Get CMIP6 data - ESMVal Tools.
-* Fire drivers? (Weather/fuel/ignitions/land and fire management?)
-* Climate drivers? ( and/or climate change?)
-
 **Actions**
 SL: Send round available monthly attribution variables, indicating ones available regionally and locally.
 DK: Rejig of the model to get working with attribution variables.
-
-
-
 
 People:
 Sl 
@@ -67,14 +57,23 @@ MB
 DN
 RW
 
-### UKESM controls issues 
+### Representation of future fitures
+Looking at future fire changes, including:
+* How to incorporate CMIP6 climate data (and the issues they have at the tails) into our Bayesian framework... a first step being finishing off Megans work 
+* Use of IMOGEN vs use of straight CMIP6 data
+* Get CMIP6 data - ESMVal Tools.
+* Fire drivers? (Weather/fuel/ignitions/land and fire management?)
+* Climate drivers? ( and/or climate change?)
+
+***Actions***
+DK/MB: Think about how to finish off UKESM control representation.
 
 People:
 MB
 JT
 CB
 DK
-
+SI
 
 ### Future vegetation and fuel dynamics
 
@@ -87,18 +86,7 @@ DK
 DN
 SL
 
-### Futures using CMIP6
-
-People:
-SI
-DK
-CH
-
-### Amazon fires 2020
-
-### INFERNO parameterisation
-
-### Linking to climate attribution
-
-### Model workflow
-(possible GMD paper next year?)
+Things we didn't get around to talking about:
+*Amazon fires 2020
+*INFERNO parameterisation
+* Model workflow (possible GMD paper next year?)
